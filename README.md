@@ -14,6 +14,7 @@ The project audits a public telecom churn dataset, explores it, and compares Log
 | `outputs/metrics.json` | Every number used in the report |
 | `outputs/test_results.csv` | Test-set results of both models |
 | `data/README.md` | How to get the dataset |
+| `demo/Demonstration_Video.mp4` | Narrated demonstration video with captions: data audit, charts, a full run, metrics and recommendation |
 | `requirements.txt` | Package versions used |
 
 ## Dataset
